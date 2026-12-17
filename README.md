@@ -1,11 +1,38 @@
-i3-polybar
+# i3-polybar
 
-Well since I am not a fan from any DE's that are available for Linux I want to make a quick environment to use with my machines.
-The files are all commented and there are no new stuff to them. 
-What I will test is to make a symlink between the files from the repo and the machine so the edit can be flawless.
+Personal Linux desktop configuration built around i3, Polybar, and Compton.
 
-To make the configuration work 100% you must install the i3-gaps.
-This package is already in the Arch Linux repository.
+I created this repository to keep a lightweight desktop setup that I could reuse across my machines, rather than relying on a full desktop environment. It serves as a backup and reference for my personal configuration.
 
-This repo is only for backup so I will not be taking any commits (like anyone even looks at my repos) :)
+## Contents
 
+- `i3/` — i3 configuration directory.
+- `polybar/` — Polybar configuration directory.
+- `compton/` — Compton configuration directory.
+- `makesymlinks.sh` — Shell script associated with the repository's symlink-based setup.
+- `README.md` — Project overview and documentation.
+
+## Configuration Approach
+
+The original goal was to link the configuration files in this repository to their locations on each machine, allowing changes to be managed from a single working copy.
+
+Before using this setup:
+
+- Review the configuration files and `makesymlinks.sh`.
+- Back up your existing desktop configuration.
+- Check any machine-specific paths, hardware settings, and application dependencies.
+- Confirm the script's destinations and behavior before running it.
+
+This is a personal configuration backup, not a verified one-command installation.
+
+## Compatibility
+
+The original documentation identifies `i3-gaps` as a requirement and references Arch Linux.
+
+Those notes describe the original environment. Compatibility with current package versions and distributions has not been verified as part of this documentation update.
+
+## Project Scope
+
+This repository is primarily for personal backup and reference. It is not intended to provide a universal desktop configuration or a supported installation package.
+
+External contributions are not currently accepted.
